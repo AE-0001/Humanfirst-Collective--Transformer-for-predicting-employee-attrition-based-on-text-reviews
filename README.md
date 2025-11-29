@@ -1,0 +1,1 @@
+# Humanfirst-Collective--Transformer-for-predicting-employee-attrition-based-on-text-reviews
